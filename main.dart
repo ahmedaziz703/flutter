@@ -21,7 +21,7 @@ class JaibMethod implements PaymentMethod {
 class JwallyMethod implements PaymentMethod {
   @override
   bool Pay(double amount) {
-    print("Paying \$$amount using JwallyMethod2");
+    print("Paying \$$amount using JwallyMethod");
     return true;
   }
 }
